@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This is currently the Tiny Tapeout example design. It adds the 8-bit numbers on ui_in and uio_in and puts the result on uo_out. It will be replaced by a programmable protocol engine.
 
 ## How to test
 
-Explain how to use your project
+Set ui_in to 20 and uio_in to 30. The output uo_out should be 50.
 
 ## External hardware
 
